@@ -1,0 +1,34 @@
+[
+  {
+    "userid": "MP10001",
+    "username": "Amit",
+    "mobile": "9876543210",
+    "left": "MP10002",
+    "right": "MP10003",
+    "active": true
+  },
+  {
+    "userid": "MP10002",
+    "username": "Left User",
+    "mobile": "9998887770",
+    "left": "MP10004",
+    "right": null,
+    "active": true
+  },
+  {
+    "userid": "MP10003",
+    "username": "Right User",
+    "mobile": "9998887771",
+    "left": null,
+    "right": null,
+    "active": false
+  },
+  {
+    "userid": "MP10004",
+    "username": "Left Child",
+    "mobile": "9998887772",
+    "left": null,
+    "right": null,
+    "active": true
+  }
+]

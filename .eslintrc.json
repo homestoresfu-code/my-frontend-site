@@ -1,0 +1,14 @@
+{
+  "extends": [
+    //... agar koi aur extends hai to wo yahan rahega
+    "plugin:react-hooks/recommended"
+  ],
+  "plugins": [
+    "react-hooks"
+  ],
+  "rules": {
+    //... agar koi aur rules hai to wo yahan rahega
+    "react-hooks/rules-of-hooks": "error",
+    "react-hooks/exhaustive-deps": "warn"
+  }
+}
